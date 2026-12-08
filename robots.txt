@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calclyft.pages.dev/sitemap.xml

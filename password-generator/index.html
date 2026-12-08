@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strong Password Generator – Secure &amp; Random | CalcLyft</title>
+<meta name="description" content="Generate strong random passwords and PINs in your browser. Choose length, symbols and numbers, see the strength meter and copy with one click.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://calclyft.pages.dev/password-generator/">
+<meta name="theme-color" content="#2457f5">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CalcLyft">
+<meta property="og:title" content="Strong Password Generator – Secure &amp; Random | CalcLyft">
+<meta property="og:description" content="Generate strong random passwords and PINs in your browser. Choose length, symbols and numbers, see the strength meter and copy with one click.">
+<meta property="og:url" content="https://calclyft.pages.dev/password-generator/">
+<meta property="og:image" content="https://calclyft.pages.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Strong Password Generator – Secure &amp; Random | CalcLyft">
+<meta name="twitter:description" content="Generate strong random passwords and PINs in your browser. Choose length, symbols and numbers, see the strength meter and copy with one click.">
+<meta name="twitter:image" content="https://calclyft.pages.dev/assets/og.png">
+<link rel="stylesheet" href="/assets/style.css?v=f02f06f8">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Strong Password & PIN Generator","url":"https://calclyft.pages.dev/password-generator/","description":"Generate strong random passwords and PINs in your browser. Choose length, symbols and numbers, see the strength meter and copy with one click.","applicationCategory":"SecurityApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this password generator safe to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. Passwords are generated entirely in your browser with a cryptographically secure random source. Nothing is sent to a server or stored."}},{"@type":"Question","name":"How long should my password be?","acceptedAnswer":{"@type":"Answer","text":"At least 12 characters for ordinary accounts and 16 or more for email, banking and your password manager. Longer is better and costs you nothing when a manager remembers it."}},{"@type":"Question","name":"What does the entropy number mean?","acceptedAnswer":{"@type":"Answer","text":"Entropy measures unpredictability in bits. Each extra bit doubles the number of guesses needed. Above about 80 bits is considered very strong for online accounts."}},{"@type":"Question","name":"Should I include symbols?","acceptedAnswer":{"@type":"Answer","text":"Symbols increase strength a little, but length matters more. If a site rejects certain symbols, drop them and add a few more characters instead."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://calclyft.pages.dev/"},{"@type":"ListItem","position":2,"name":"Strong Password & PIN Generator","item":"https://calclyft.pages.dev/password-generator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/" aria-label="CalcLyft home"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b6bff"/><stop offset="1" stop-color="#1a43d1"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#g)"/><path d="M8.5 22 14 15.5l3.5 3.5L24 10.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 10h5.5v5.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Calc<b>Lyft</b></span></a>
+<nav class="nav" aria-label="Main">
+<label class="cur"><span>Currency</span><select id="cur-select" aria-label="Currency"><option value="USD">USD</option><option value="PKR">PKR</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="INR">INR</option><option value="AED">AED</option><option value="CAD">CAD</option><option value="AUD">AUD</option></select></label>
+<a href="/#tools">Tools</a><a class="hide-s" href="/about/">About</a><a class="hide-s" href="/contact/">Contact</a>
+</nav></div></header>
+<main id="main">
+<div class="tool-band" style="--tc:#475569;--tc2:#0f172a"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/#tools">Tools</a> › <span>Strong Password &amp; PIN Generator</span></nav>
+<header class="tool-head"><div class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><div><h1>Strong Password &amp; PIN Generator</h1><p>Create strong, truly random passwords and PINs in one click. Generated locally in your browser using your device&rsquo;s secure random number generator.</p></div></header></div></div>
+<div class="wrap">
+<div class="app">
+<div class="panel"><h2>Options</h2>
+<div class="seg" role="radiogroup" aria-label="Type"><label><input type="radio" name="m" value="pw" checked><span>Password</span></label><label><input type="radio" name="m" value="pin"><span>PIN</span></label></div>
+<div class="field"><label for="len">Length: choose 8 to 64</label><div class="row2" style="grid-template-columns:1fr 90px;align-items:center"><input id="len" type="range" min="8" max="64" value="16"><div class="inp"><input id="len-n" type="number" min="8" max="64" value="16" inputmode="numeric"></div></div></div>
+<div id="pw-opts"><span class="lab" style="font-weight:600;font-size:14.5px;display:block;margin-bottom:8px">Include</span>
+<label class="check"><input type="checkbox" id="o-up" checked> Uppercase letters (A–Z)</label>
+<label class="check"><input type="checkbox" id="o-lo" checked> Lowercase letters (a–z)</label>
+<label class="check"><input type="checkbox" id="o-nu" checked> Numbers (0–9)</label>
+<label class="check"><input type="checkbox" id="o-sy" checked> Symbols (!@#$%…)</label>
+<label class="check"><input type="checkbox" id="o-amb"> Avoid look-alike characters (I, l, 1, O, 0)</label></div>
+</div>
+<div class="panel" aria-live="polite"><h2>Your password</h2>
+<div class="pw" id="pw"></div>
+<div class="meter"><i id="meter"></i></div><div class="note" id="r-strength" style="margin:0 0 14px"></div>
+<div class="btns"><button type="button" class="btn pri" id="gen">Generate new</button><button type="button" class="btn" id="copy">Copy</button></div>
+<p class="note">Nothing is stored or transmitted. Use a different password for every account and keep them in a password manager.</p></div></div>
+<article class="guide"><h2>How to use the password generator</h2>
+<ol><li>Pick <strong>Password</strong> or <strong>PIN</strong>.</li>
+<li>Set the length. For important accounts aim for at least 16 characters.</li>
+<li>Choose which character types to include.</li>
+<li>Press <strong>Copy</strong> and paste the result straight into your password manager or the sign-up form.</li></ol>
+<h2>How the passwords are made</h2>
+<p>Characters are picked with <code>crypto.getRandomValues</code>, the cryptographically secure random generator built into your browser, using rejection sampling so every character is equally likely. At least one character from each selected type is guaranteed and then the order is shuffled.</p>
+<span class="formula">Entropy (bits) = length × log2(size of character pool)</span>
+<p><strong>Example:</strong> A 16-character password using all four character types draws from a pool of 86 characters, giving 16 × log2(86) ≈ 103 bits of entropy. That is far beyond what attackers can brute-force.</p>
+<h2>Password best practices</h2>
+<ul><li>Use a <strong>unique</strong> password for every account so one breach does not expose others.</li>
+<li>Prefer <strong>length</strong> over complexity. A long random password beats a short clever one.</li>
+<li>Store them in a reputable <strong>password manager</strong> instead of reusing or memorising.</li>
+<li>Turn on <strong>two-factor authentication</strong> wherever it is offered.</li>
+<li>Do not share passwords by email or chat.</li></ul>
+<h2>About PINs</h2>
+<p>PINs are short, so they are only safe where the system limits wrong attempts, such as a phone lock screen or a bank card. Avoid birthdays and patterns such as 1234.</p>
+<section class="faq"><h2>Frequently asked questions</h2><details><summary>Is this password generator safe to use?</summary><p>Yes. Passwords are generated entirely in your browser with a cryptographically secure random source. Nothing is sent to a server or stored.</p></details><details><summary>How long should my password be?</summary><p>At least 12 characters for ordinary accounts and 16 or more for email, banking and your password manager. Longer is better and costs you nothing when a manager remembers it.</p></details><details><summary>What does the entropy number mean?</summary><p>Entropy measures unpredictability in bits. Each extra bit doubles the number of guesses needed. Above about 80 bits is considered very strong for online accounts.</p></details><details><summary>Should I include symbols?</summary><p>Symbols increase strength a little, but length matters more. If a site rejects certain symbols, drop them and add a few more characters instead.</p></details></section></article>
+<section class="related"><h2>More free tools</h2><div class="grid"><a class="tool-card" href="/word-counter/" data-cat="Writing" data-name="word, character &amp; reading time counter free online word counter: count words, characters with and without spaces, sentences and paragraphs, and see reading time and top keywords instantly. writing" style="--tc:#3b82f6;--tc2:#1d4ed8"><div class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h14"/></svg></div><span class="cat">Writing</span><h3>Word, Character &amp; Reading Time Counter</h3><p>Paste or type your text to count words, characters, sentences and paragraphs, estimate reading and speaking…</p><span class="go">Open tool →</span></a><a class="tool-card" href="/qr-code-generator/" data-cat="Utility" data-name="qr code generator (text, url, wifi) create free qr codes for links, text and wifi networks. pick colors and size, then download as png or svg. no signup, no watermark, no expiry. utility" style="--tc:#06b6d4;--tc2:#0e7490"><div class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3M21 14v.01M14 21h3M21 17v4"/></svg></div><span class="cat">Utility</span><h3>QR Code Generator (Text, URL, WiFi)</h3><p>Make a QR code for a website link, any text or your WiFi network, then download it as a PNG or scalable SVG.…</p><span class="go">Open tool →</span></a><a class="tool-card" href="/percentage-calculator/" data-cat="Math" data-name="percentage &amp; discount calculator free percentage calculator: find x% of y, what percent one number is of another, percent change, and sale price after discount and tax. math" style="--tc:#f59e0b;--tc2:#d97706"><div class="tile" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></div><span class="cat">Math</span><h3>Percentage &amp; Discount Calculator</h3><p>Five percentage calculators in one: percent of a number, percent of a total, percent change, add or subtract…</p><span class="go">Open tool →</span></a></div></section>
+</div></main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div><h2>CalcLyft</h2><p>Free, fast online calculators and tools. No signup, no tracking of your inputs, and everything runs in your browser.</p></div>
+<div><h2>Popular tools</h2><ul><li><a href="/freelance-hourly-rate-calculator/">Freelance Hourly Rate Calculator</a></li><li><a href="/youtube-money-calculator/">YouTube Money &amp; Sponsorship Calculator</a></li><li><a href="/compound-interest-sip-calculator/">Compound Interest &amp; SIP Calculator</a></li><li><a href="/age-calculator/">Exact Age &amp; Birthday Countdown</a></li><li><a href="/bmi-calculator/">BMI &amp; Ideal Weight Calculator</a></li><li><a href="/word-counter/">Word, Character &amp; Reading Time Counter</a></li><li><a href="/password-generator/">Strong Password &amp; PIN Generator</a></li><li><a href="/percentage-calculator/">Percentage &amp; Discount Calculator</a></li><li><a href="/qr-code-generator/">QR Code Generator (Text, URL, WiFi)</a></li><li><a href="/emi-mortgage-calculator/">EMI &amp; Home Mortgage Calculator</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms/">Terms &amp; Disclaimer</a></li></ul></div>
+</div>
+<p class="copy">© 2026 CalcLyft. Calculators are for information only and are not financial, medical or legal advice.</p>
+</div></footer>
+<script src="/assets/site.js?v=1f01bd38" defer></script><script src="/assets/js/password-generator.js?v=639d9315" defer></script>
+</body>
+</html>
